@@ -28,9 +28,6 @@ Coming Sooooonnnnnn....!!!!!!
 ### 🔗 LinkedIn  
 https://www.linkedin.com/in/tamanna-walia-a7470328b
 
-### 🌍 Portfolio  
-https://tamannadotdev.netlify.app
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
