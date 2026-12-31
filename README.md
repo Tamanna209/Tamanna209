@@ -49,22 +49,6 @@ const tamanna = {
 
 > **"From DOM to Deployment — building systems that actually run in production."**
 
----
-
-## Featured Projects
-
-| Project | Highlights | Stack | Status / Link |
-| :--- | :--- | :--- | :---: |
-| **E-commerce Platform & Admin Panel** | Full order lifecycle, **Shiprocket** booking/tracking/RTO, **Razorpay** + COD, SEO & Google Analytics | React, Node, Express, MongoDB, Tailwind | `LIVE` |
-| **Inventory & Billing ERP** | Multi-franchise/shop-level stock sync, instant billing & store-wise reporting | React, Node, Express, PostgreSQL, Prisma | `DEPLOYED` |
-| **Online Test Proctoring System** | OTP auth, mandatory cam/mic check, tab-switch & blur detection, auto-block, admin dashboard | MERN, JWT, Web APIs, Tailwind | [Live Demo](https://proctortamdev.netlify.app) |
-| **WhatsApp Automation Broadcaster** | QR login, ExcelJS bulk import, sequential queue, delay/retry & session handling | Node.js, Puppeteer, Express, ExcelJS | [Source Code](https://github.com/Tamanna209/broader) |
-| **Email Automation System** | Trigger-based sequences, **Brevo** templates, webhook open/click tracking & retries | Node.js, Express, Brevo, Webhooks | `DEPLOYED` |
-| **Real Estate Listing Portal** | Custom dealer showcase with property catalog & client lead/inquiry management | React, Node, Express, MongoDB | `DEPLOYED` |
-| **Instagram Auto-Reply Dashboard** | Keyword & **LangChain** AI-assisted comment-to-DM automation via Graph API webhooks | MERN, LangChain, Graph API | `WIP` |
-| **Company ERP + Biometric Sync** | Attendance synced from face-recognition hardware, linked payroll & project Kanban | React, Node, PostgreSQL, Prisma | `WIP` |
-
----
 
 ## Tech Stack
 
